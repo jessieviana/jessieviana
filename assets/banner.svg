@@ -188,7 +188,7 @@
   <use href="#ttl" class="main" fill="#ffffff"/>
 
   <text x="500" y="214" text-anchor="middle" font-size="17" fill="#00e5ff" font-family="Courier New, Courier, monospace">jessieviana@cloud-defender:~$ ./cloud --connect --security<tspan class="cur">█</tspan></text>
-  <text x="500" y="250" text-anchor="middle" font-size="13" letter-spacing="3" fill="#9fb3d9" font-family="Courier New, Courier, monospace">JÉSSICA VIANA · AWS DEVELOPER · CLOUD PRACTITIONER · CONNECT (EM FORMAÇÃO)</text>
+  <text x="500" y="250" text-anchor="middle" font-size="13" letter-spacing="3" fill="#9fb3d9" font-family="Courier New, Courier, monospace">JÉSSICA VIANA · BLUE TEAM · AWS DEVELOPER · AMAZON CONNECT</text>
 
   <!-- HUD -->
   <g fill="none" stroke="#00e5ff" stroke-opacity="0.55" stroke-width="2">
