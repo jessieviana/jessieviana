@@ -3,25 +3,25 @@
 </p>
 
 <p align="center">
-  <img src="assets/boot.svg" alt="Terminal: perfil Cloud AWS, Amazon Connect e Cibersegurança; Developer Associate e Cloud Practitioner; aprendendo Amazon Connect; aberta a oportunidades remotas ou híbridas; admin da Gotham Tech Community" width="100%">
+  <img src="assets/boot.svg" alt="Terminal: perfil Cloud AWS, Amazon Connect e Blue Team; Developer Associate e Cloud Practitioner; formada em Amazon Connect; aberta a oportunidades remotas; admin da Gotham Tech Community" width="100%">
 </p>
 
 <img src="assets/h-whoami.svg" alt="// whoami" width="100%">
 
 ```
-Vim do atendimento ao cliente (SAC e Vendas) e do ensino, e hoje construo carreira em nuvem e cibersegurança. 
-Conheço o contact center por dentro, e é agora quero construir (e proteger) o que roda por trás dele.
+Vim do atendimento ao cliente (SAC e Vendas) e do ensino, e hoje construo carreira em segurança em nuvem.
+Conheço o contact center por dentro, e agora protejo o que roda por trás dele.
 
-Certificada AWS (Developer Associate e Cloud Practitioner), 320h de cibersegurança no Hackers do Bem (Blue Team) 
-e em formação em Amazon Connect na Escola da Nuvem.
+Certificada AWS (Developer Associate e Cloud Practitioner), Trilha de cibersegurança no Hackers do Bem (Blue Team) e
+formação em Amazon Connect concluída na Escola da Nuvem.
 
-Busco minha primeira oportunidade: Amazon Connect (desenvolvimento ou sustentação) / CloudOps. 
+Busco minha primeira oportunidade em TI: Amazon Connect (desenvolvimento ou sustentação) / CloudOps.
 Meu objetivo de longo prazo é Segurança em Nuvem e instrutoria.
 ```
 
-**EN —** Customer-service background turned cloud developer. AWS Certified Developer – Associate and Cloud Practitioner, Blue Team training (320h), currently learning Amazon Connect. Looking for a first role in Amazon Connect (development or administrator) / CloudOps, with a long-term goal in Cloud Security.
-
 <img src="assets/h-projects.svg" alt="// ls ~/projects" width="100%">
+
+**Mais recente:** [iara-guia-medico-amazon-connect](https://github.com/jessieviana/iara-guia-medico-amazon-connect), atendente virtual de saúde por chat e voz em Amazon Connect, Lex, Amazon Q in Connect, Lambda e DynamoDB, com escalonamento para atendente humano. Projeto em equipe da formação em Amazon Connect.
 
 <table>
   <tr>
@@ -33,8 +33,6 @@ Meu objetivo de longo prazo é Segurança em Nuvem e instrutoria.
 
 Também em equipe: **Nova Solutions** (arquitetura AWS de controle de consumo por parceiros).
 
-**Em breve:** projeto em equipe da formação em Amazon Connect (Escola da Nuvem), que vou documentar aqui assim que for concluído.
-
 <img src="assets/h-path.svg" alt="// learning-path" width="100%">
 
 ```
@@ -43,18 +41,22 @@ Também em equipe: **Nova Solutions** (arquitetura AWS de controle de consumo po
 ├──────────────────────────────────────┼──────────────────────┤
 │ AWS Developer Associate (DVA-C02)    │ ✓ CERTIFICADA        │
 │ AWS Cloud Practitioner (CLF-C02)     │ ✓ CERTIFICADA        │
-│ Amazon Connect · Escola da Nuvem     │ >> EM FORMAÇÃO       │
+│ Amazon Connect · Escola da Nuvem     │ ✓ CONCLUÍDO          │
+│ Amazon Connect · badges AWS          │ ✓ CONQUISTADAS       │
 │ Cibersegurança · Hackers do Bem      │ ✓ CONCLUÍDO          │
 └──────────────────────────────────────┴──────────────────────┘
 ```
 
 <img src="assets/h-stack.svg" alt="// stack" width="100%">
 
+![Amazon Connect](https://img.shields.io/badge/Amazon_Connect-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Lex](https://img.shields.io/badge/Lex-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![Lambda](https://img.shields.io/badge/Lambda-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![API Gateway](https://img.shields.io/badge/API_Gateway-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![S3](https://img.shields.io/badge/S3-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![IAM](https://img.shields.io/badge/IAM-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
-![Lex](https://img.shields.io/badge/Lex-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
 ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624)
 ![Ansible](https://img.shields.io/badge/Ansible-0d1117?style=flat-square&logo=ansible&logoColor=EE0000)
