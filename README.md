@@ -3,25 +3,27 @@
 </p>
 
 <p align="center">
-  <img src="assets/boot.svg" alt="Terminal: perfil Cloud AWS, Amazon Connect e Blue Team; Developer Associate e Cloud Practitioner; formada em Amazon Connect; aberta a oportunidades remotas; admin da Gotham Tech Community" width="100%">
+  <img src="assets/boot.svg" alt="Terminal: Amazon Connect, IA e segurança em nuvem; Developer Associate e Cloud Practitioner; extensão em Amazon Connect; aberta a oportunidades remotas; admin da Gotham Tech Community" width="100%">
 </p>
 
 <img src="assets/h-whoami.svg" alt="// whoami" width="100%">
 
 ```
-Vim do atendimento ao cliente (SAC e Vendas) e do ensino, e hoje construo carreira em segurança em nuvem.
-Conheço o contact center por dentro, e agora protejo o que roda por trás dele.
+Atendi clientes por anos (SAC e vendas) e também ensinei. Hoje uso essa experiência para construir e sustentar
+a tecnologia por trás do atendimento: Amazon Connect, com IA e um olhar de segurança.
 
-Certificada AWS (Developer Associate e Cloud Practitioner), Trilha de cibersegurança no Hackers do Bem (Blue Team) e
-formação em Amazon Connect concluída na Escola da Nuvem.
+Certificada AWS (Developer Associate e Cloud Practitioner), extensão em Amazon Connect concluída na Escola da Nuvem
+e formação em Cibersegurança no Hackers do Bem (Blue Team).
 
-Busco minha primeira oportunidade em TI: Amazon Connect (desenvolvimento ou sustentação) / CloudOps.
-Meu objetivo de longo prazo é Segurança em Nuvem e instrutoria.
+Busco minha primeira oportunidade em TI: Amazon Connect (suporte, sustentação ou desenvolvimento) / CloudOps,
+ou como Instrutora Técnica. Meu objetivo de longo prazo é Segurança em Nuvem.
 ```
+
+**In English:** AWS Certified Developer – Associate and Cloud Practitioner with a customer service background. I built the bot and generative AI part of [Iara](https://github.com/jessieviana/iara-guia-medico-amazon-connect), an academic team project: a chat and voice virtual assistant on Amazon Connect. Looking for my first remote opportunity in Amazon Connect or cloud operations.
 
 <img src="assets/h-projects.svg" alt="// ls ~/projects" width="100%">
 
-**Mais recente:** [iara-guia-medico-amazon-connect](https://github.com/jessieviana/iara-guia-medico-amazon-connect), atendente virtual de saúde por chat e voz em Amazon Connect, Lex, Amazon Q in Connect, Lambda e DynamoDB, com escalonamento para atendente humano. Projeto em equipe da formação em Amazon Connect.
+<a href="https://github.com/jessieviana/iara-guia-medico-amazon-connect"><img src="assets/card-iara.svg" alt="Projeto em destaque: Iara, guia médico por chat e voz no Amazon Connect, em grupo de 8 pessoas. Minha frente: bot e IA generativa, Lambdas, DynamoDB, logs e testes. Em testes com dados simulados: 96 atendimentos, 62,5% resolvidos pela Iara." width="100%"></a>
 
 <table>
   <tr>
@@ -82,5 +84,5 @@ Também em equipe: **Nova Solutions** (arquitetura AWS de controle de consumo po
 [![Credly](https://img.shields.io/badge/Credly-badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0d1117)](https://www.credly.com/users/jessieviana)
 
 ```
-[ SESSION ACTIVE · jessieviana@cloud-defender:~$ █ ]
+[ SESSION ACTIVE · jessieviana@ai-developer:~$ █ ]
 ```
