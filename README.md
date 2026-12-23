@@ -29,7 +29,7 @@ ou como Instrutora Técnica. Meu objetivo de longo prazo é Segurança em Nuvem.
   <tr>
     <td width="33%"><a href="https://github.com/jessieviana/idosomais"><img src="assets/card-idoso-plus.svg" alt="idoso-plus: painel de saúde para idosos com voz e IA, projeto final em equipe na Escola da Nuvem (concluído)" width="100%"></a></td>
     <td width="33%"><a href="https://github.com/jessieviana/lab-jogo-adivinhacao-aws-serverless"><img src="assets/card-jogo-adivinhacao.svg" alt="lab-jogo-adivinhacao: jogo de adivinhação serverless com S3, API Gateway e Lambda em Python (concluído)" width="100%"></a></td>
-    <td width="33%"><a href="https://github.com/jessieviana/blue-team-lab"><img src="assets/card-blue-team-lab.svg" alt="blue-team-lab: infraestrutura corporativa simulada e segura com alertas de login SSH no Graylog (a publicar)" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/jessieviana/gcp-vpc-seguranca"><img src="assets/card-gcp-vpc.svg" alt="gcp-vpc-seguranca: isolamento entre redes VPC, firewall e SSH via IAP no Google Cloud (concluído)" width="100%"></a></td>
   </tr>
 </table>
 
@@ -46,11 +46,14 @@ Também em equipe: **Nova Solutions** (arquitetura AWS de controle de consumo po
 │ Amazon Connect · Escola da Nuvem     │ ✓ CONCLUÍDO          │
 │ Amazon Connect · badges AWS          │ ✓ CONQUISTADAS       │
 │ Cibersegurança · Hackers do Bem      │ ✓ CONCLUÍDO          │
+│ ISC2 CC (exame)                      │ ✓ APROVADA           │
 └──────────────────────────────────────┴──────────────────────┘
 ```
 
 <img src="assets/h-stack.svg" alt="// stack" width="100%">
 
+![ISC2 CC](https://img.shields.io/badge/ISC2_CC-Exame_aprovado-0d1117?style=flat-square&logo=isc2&logoColor=468145)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0d1117?style=flat-square&logo=googlecloud&logoColor=4285F4)
 ![Amazon Connect](https://img.shields.io/badge/Amazon_Connect-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![Lex](https://img.shields.io/badge/Lex-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![Lambda](https://img.shields.io/badge/Lambda-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
