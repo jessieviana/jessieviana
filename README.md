@@ -56,6 +56,12 @@ Também em equipe: **Nova Solutions** (arquitetura AWS de controle de consumo po
 │ Google Cloud ACE                     │ … EM PREPARAÇÃO      │
 └──────────────────────────────────────┴──────────────────────┘
 ```
+**Google Cloud · selos de conclusão de curso (dez/2026), na preparação para o ACE:**
+- Google Cloud Fundamentals: Core Infrastructure
+- Essential Google Cloud Infrastructure: Foundation
+- Essential Google Cloud Infrastructure: Core Services
+- Elastic Google Cloud Infrastructure: Scaling and Automation
+- Getting Started with Google Kubernetes Engine
 
 <img src="assets/h-stack.svg" alt="// stack" width="100%">
 
@@ -76,7 +82,7 @@ Também em equipe: **Nova Solutions** (arquitetura AWS de controle de consumo po
 <img src="assets/h-mentorship.svg" alt="// mentorship.log" width="100%">
 
 ```
-[INFO] Mentora Técnica voluntária · Escola da Nuvem
+[INFO] Mentora Técnica AWS voluntária · Escola da Nuvem
 [INFO] 83,3% dos alunos acompanhados que fizeram o exame aprovados no Cloud Practitioner
 [INFO] Admin · Gotham Tech Community (comunidade tech liderada por mulheres)
 ```
